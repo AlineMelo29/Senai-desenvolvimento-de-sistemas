@@ -1,0 +1,127 @@
+
+clientes = []
+numero = []
+itens = []
+
+def funcao_valor_total_item (preco_do_produto, numero_de_itens):
+    valor_total_item = preco_do_produto*numero_de_itens
+    return valor_total_item
+
+
+def funcao_valor_total_compra (valor_total_compra, valor_total_item):
+    while retornar_menu != "não":
+        valor_total_compra = sum(valor_total_item)
+        return valor_total_compra
+
+def funcao_desconto_porcentagem (desconto_total):
+    desconto_porcentagem = desconto_total*100      
+    return desconto_porcentagem
+    
+def funcao_valor_do_desconto (valor_total_compra,desconto_total):
+    valor_do_desconto = valor_total_compra*desconto_total
+    return valor_do_desconto
+
+def funcao_valor_com_desconto (valor_total_compra,valor_do_desconto):
+    valor_com_desconto = valor_total_compra - valor_do_desconto
+    return valor_com_desconto
+
+def dados_pessoais(nome, idade, possui_cadastro, numero_itens):
+    nome = input("Digite o nome: ")
+    idade = int(input("Digite a idade: "))
+    possui_cadastro = input("Possui cadastro?: ")
+    numero_itens = int(input("Digite o número de itens: "))
+    for i in range(numero_itens):
+        clientes.append(nome)
+
+def funcao_numero_de_vendas ():
+    numero_de_vendas = len(itens)
+
+def funcao_media_por_venda (faturamento,numero_itens):
+    media_por_venda = faturamento/numero_itens
+    return media_por_venda
+
+def funcao_faturamento(valor_total_compra):
+    faturamento_total = sum(valor_total_compra)
+    return faturamento_total
+
+def funcao_desconto_total(valor_com_desconto):
+    if valor_com_desconto < 100:
+        desconto_valor = 0
+    elif valor_com_desconto < 200:
+        desconto_valor = 0.05
+    else : 
+        desconto_valor = 0.1
+    if idade >= 60 or possui_cadastro == "sim":
+        desconto_adicional = 0.05 
+    valor_desconto_total = desconto_valor + desconto_adicional
+    return valor_desconto_total
+
+
+def exibir_menu():
+    print("1- Registrar Venda")
+    print("2- Consultar Faturamento")
+    print("3 - Encerrar Sistema")
+
+def registrar_venda():
+        nome_produto = input("Qual o produto?: ")
+        possui_no_estoque = input("Possui no estoque?:" )
+        if possui_no_estoque == "sim":
+            preco_do_produto = float(input("Qual o valor?: "))
+            if preco_do_produto <= 0:
+                break
+
+def consultar_faturamento():
+    faturamento = sum(valor_com_desconto)
+    if numero_de_vendas != 0:
+        print ("================================")
+        print("FATURAMENTO DO DIA")
+        print("================================")
+        print("Quantidade de vendas:" ,numero_de_vendas)
+        print("Faturamento total: ",faturamento)
+        print("Media por venda: ",media_por_venda)
+        print("================================")
+        return faturamento  
+
+def encerrar_sistema():
+    print("================================")
+    print("FECHAMENTO DO EXPEDIENTE")
+    print("================================")
+    print("Total de vendas: ", numero_de_vendas)
+    print("Faturamento final: ", faturamento)
+    print("================================")
+    print("Sistema encerrado com sucesso!")
+
+
+def resumo_compras ():
+        print("O valor final da compra é de:", valor_com_desconto)
+        print("================================")
+        print("RESUMO DA COMPRA")
+        print("================================")
+        print("Cliente: ", nome)
+        print("Valor original: ", valor_total_compra)
+        print("Desconto: ",desconto_porcentagem,"%")
+        print("Valor final: ",valor_com_desconto)
+        print("================================")
+        print("Venda registrada com sucesso!")
+
+exibir_menu()
+opcao = int(input("Escolha uma opção: "))
+if opcao == 1:
+    dados_pessoais()
+    registrar_venda()
+    retornar_menu = input("Mais um item?: ")
+    if retornar_menu == "sim":
+        registrar_venda()
+    else:
+        print("O valor total da compra é", valor_total_compra)
+        break        
+    resumo_compras ()
+
+elif opcao == 2:
+    consultar_faturamento()
+
+elif opcao == 3:
+    encerrar_sistema()
+    break
+else :
+    print ("Opção Invalida!")
