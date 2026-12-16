@@ -1,0 +1,52 @@
+Algoritmo "EscalasTemperatura"
+// Disciplina   : Desenvolvimento de sistemas
+// Professor   : Antonio Carlos Nicolodi 
+// Descrição   : COnverte as escalas de temperatura
+// Autor(a)    : Aline Melo da Silva
+// Data atual  : 24/11/2026
+Var
+// Seção de Declarações das variáveis 
+EscalaAtual : caracter
+Convercao : inteiro
+Temperatura : real
+TemperaturaConvertida : real
+
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+   escreval ("Digite a Temperatura")
+   leia(Temperatura)
+
+   escreval ("1 — Celsius para Fahrenheit;")
+   escreval ("2 — Fahrenheit para Celsius;")
+   escreval ("3 — Celsius para Kelvin;")
+   escreval ("4 — Kelvin para Celsius;")
+   leia(Convercao)
+   escolha Convercao
+
+   
+caso 1
+     se (Temperatura >= -273.15) então
+        TemperaturaConvertida <- (Temperatura * 9 / 5) + 32
+            escreval("A temperatura convertida é: ", TemperaturaConvertida)
+fimse
+caso 2
+    se(Temperatura >= -459.67) então
+                    TemperaturaConvertida <- (Temperatura -32) * 5 / 9)
+            escreval("A temperatura convertida é: ", TemperaturaConvertida)
+     fimse
+caso 3
+     se (Temperatura >= -273.15) então
+        TemperaturaConvertida <- (Temperatura + 273.15)
+            escreval("A temperatura convertida é: ", TemperaturaConvertida)
+fimse
+caso 4
+     se (Temperatura >= 0) então
+       TemperaturaConvertida <- (Temperatura -273.15)
+            escreval("A temperatura convertida é: ", TemperaturaConvertida)
+      fimse
+outrocaso
+      escreval("Opção inválida")
+ fimescolha
+
+Fimalgoritmo
