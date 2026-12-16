@@ -1,0 +1,105 @@
+#Pilha (Stack)
+#LIFO – último a entrar, primeiro a sair.
+
+#Lista Nível 1:
+
+# #Exercicio 1
+# planilha = []
+# planilha.append(10)
+# planilha.append(20)
+# planilha.append(30)
+
+# print(planilha)
+
+
+#Exercicio 2
+# frutas = ["maça", "banana", "uva"]
+# frutas.append("laranja")
+
+# print(frutas)
+
+
+#Exercício 3
+# numeros = [5, 10, 15 , 20]
+# numeros.pop(-4)
+# print(numeros)
+
+
+#Exercicio 4
+# nomes = ["Aline", "Arthur", "Thayna", "Mariana"]
+# numero_nomes = len(nomes)
+# print(numero_nomes)
+
+#Exercício 5
+# numeros = [100, 200, 300]
+# numero_topo = numeros.pop(0)
+# print(numero_topo)
+
+#Exercício 6
+# from collections import deque
+# livros = ["Dom Cascumuro", "O Auto da Comparecida", "O sol da meia-noite", "Química Orgânica"]
+# ultimo_elemento = livros.pop(-1)
+# print (ultimo_elemento)
+
+#Exercício 7
+# pilha = []
+# numero_itens = len (pilha)
+
+# if numero_itens > 0 :
+#     print ("Há elemetos nessa pilha")
+# else:
+#     print ("A pilha está vazia")
+
+
+#Exercicio 8
+# numeros = []
+# for i in range(5):
+#     numero_solicitado = int(input("Por favor adicione um número: "))
+#     numeros.append(numero_solicitado)
+# print(numeros)
+
+
+#Exercício 9
+# pilha = [1, 2, 3, 4, 5]
+# numero_itens = len(pilha)
+
+# for i in range(numero_itens):
+#     item_removido = pilha.pop()
+#     print(f"Removido: {item_removido}")
+
+#Exercicício 10
+# alimentos = ["arroz", "feijão", "café", "leite"]
+# alimentos.pop(1)
+# alimentos.pop(2)
+
+# print(alimentos)
+
+
+#Nível 2
+#Nível médio
+
+#Exercício 11
+# nomes = []
+# quantidade_nomes = int(input("Digite a quantidade de nomes que deseja adicionar: "))
+
+# for i in range(quantidade_nomes):
+#     nome = input(f"Digite o nome: ")
+#     nomes.append(nome)
+#     print (f"Nome adicionado: {nomes}")
+
+# print("Lista de nomes:", nomes[::-1])
+
+#Exercício 12
+# notas = [7, 5, 9, 6, 9]
+# notas.pop()
+# somatorio = sum(notas)
+# numero_itens = len(notas)
+# media = somatorio/numero_itens
+# print(media)
+
+#Exercício 13 
+# palavra = []
+# nome_palavra = input("Escolha uma palavra: ")
+# numero_de_letras = len(nome_palavra)
+
+# for i in range(numero_de_letras):
