@@ -1,0 +1,45 @@
+Algoritmo "Saque"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Antonio Carlos Nicolodi
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 24/11/2026
+var
+   saldoatual : real
+   saque : real
+   deposito : real
+   opcoes : real
+   // Seção de Declarações das variáveis
+
+
+Inicio
+   // Seção de Comandos, procedimento, funções, operadores, etc...
+   saldoatual <- 500
+   repita
+   escreval ("Escolha uma opção:")
+   escreval ("1 - Consultar saldo")
+   escreval ("2 - Realize um saque")
+   escreval ("3 - Sair do Menu")
+
+
+   leia(opcoes)
+
+
+   escolha opcoes
+   caso 1
+      escreval("seu saldo é R$:", saldoatual)
+caso 2
+      escreva ("Digite o valor do saque : ")
+      leia(saque)
+      se (saque > 0) e (saque <= saldoatual) entao
+         saldoatual <- saldoatual - saque
+         escreval ("Saque realizado")
+         senao
+         escreval ("Saque não realizado")
+ fimse
+      outrocaso
+      escreval("Opção inválida")
+ fimescolha
+ 
+ ate ( opcoes=3)
+Fimalgoritmo
